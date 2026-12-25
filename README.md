@@ -17,10 +17,5 @@ Fayllar ölçüsünə görə repoya əlavə edilməyib, əvvəlcə təmizləmə 
 5. RFM seqmentasiyası
 6. 5 əsas tapıntı
 
-## Əsas nəticələr
-- ...
-- ...
-- ...
-
 ## İstifadə olunan alətlər
 Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
